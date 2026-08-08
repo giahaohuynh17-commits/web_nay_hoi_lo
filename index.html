@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Web Mẫu Của Tôi</title>
+    <style>
+        /* --- PHẦN GIAO DIỆN (CSS) --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Thanh điều hướng */
+        header {
+            background-color: #2c3e50;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* Khu vực nội dung chính */
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        /* Hộp tương tác nút bấm */
+        .interactive-box {
+            background-color: #e8f4f8;
+            padding: 20px;
+            border-left: 5px solid #3498db;
+            margin: 20px 0;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        button {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #27ae60;
+            min-height: 24px;
+        }
+
+        /* Chân trang */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- --- CẤU TRÚC TRANG WEB (HTML) --- -->
+
+    <!-- Tiêu đề & Menu -->
+    <header>
+        <h1>Chào Mừng Đến Với Trang Web Của Tôi</h1>
+        <nav>
+            <a href="#">Trang Chủ</a>
+            <a href="#">Giới Thiệu</a>
+            <a href="#">Liên Hệ</a>
+        </nav>
+    </header>
+
+    <!-- Nội dung -->
+    <div class="container">
+        <h2>Giới thiệu bản thân</h2>
+        <p>Đây là một trang web mẫu đơn giản được tạo bằng HTML, CSS và JavaScript. Bạn có thể sử dụng bộ khung này để bắt đầu phát triển các dự án cá nhân, viết blog hoặc làm các bài tập lập trình.</p>
+        
+        <h2>Khu vực thử nghiệm tính năng</h2>
+        <p>Hãy thử nhấn vào nút bên dưới để xem sự thay đổi được điều khiển bởi JavaScript:</p>
+
+        <!-- Khối tương tác -->
+        <div class="interactive-box">
+            <button id="myButton">Bấm vào đây!</button>
+            <p id="message"></p>
+        </div>
+
+        <h2>Mục tiêu học tập</h2>
+        <p>Lập trình web rất thú vị! Bằng cách thay đổi các thẻ HTML, bạn định hình nội dung. Bằng cách sửa CSS, bạn thay đổi màu sắc, giao diện. Và JavaScript giúp trang web trở nên sống động hơn.</p>
+    </div>
+
+    <!-- Chân trang -->
+    <footer>
+        <p>© 2026 Trang Web Mẫu Đơn Giản. Được thiết kế bởi tôi.</p>
+    </footer>
+
+    <!-- --- TÍNH NĂNG TƯƠNG TÁC (JAVASCRIPT) --- -->
+    <script>
+        // Lấy các phần tử từ HTML thông qua ID
+        const button = document.getElementById('myButton');
+        const message = document.getElementById('message');
+
+        // Lắng nghe sự kiện khi người dùng click vào nút
+        button.addEventListener('click', function() {
+            // Thay đổi nội dung hiển thị trong thẻ p#message
+            message.textContent = "🎉 Chúc bạn một ngày tốt lành! Bạn vừa kích hoạt JavaScript thành công.";
+            
+            // Đổi màu nền của hộp tương tác để tạo hiệu ứng sinh động
+            button.style.backgroundColor = '#27ae60';
+            button.textContent = 'Đã Bấm!';
+        });
+    </script>
+
+</body>
+</html>
